@@ -1,6 +1,6 @@
 # II.3510_2627_Skills_MLkit
 
-Android demonstration for topic 11: category suggestions from an object photo and barcode reading from a photo. Based on our pair's project: https://github.com/jafarifi/II.3510_2627_Skills_MLkit
+Android demonstration for topic 11: category suggestions from an object photo and barcode reading from a photo. Based on our pair's project: https://github.com/angyDKA/II.3510_2627_Skills_MLkit
 
 ## Open and run
 
